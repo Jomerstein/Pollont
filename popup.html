@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BalonPie Sync</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>BalonPie Sync</h1>
+      <p class="sub">FLOW video + YouTube audio</p>
+
+      <div class="actions">
+        <button id="detectBtn">1) Detectar pestañas</button>
+        <button id="roiBtn">2) Seleccionar timer (ROI)</button>
+        <button id="syncBtn" class="primary">3) Sincronizar ahora</button>
+      </div>
+
+      <label class="field">
+        Umbral (ms)
+        <input id="thresholdInput" type="number" min="0" step="10" />
+      </label>
+
+      <pre id="status" class="status">Listo.</pre>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  width: 340px;
+  background: #f4f8f7;
+  color: #0f1d1b;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.card {
+  padding: 14px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.sub {
+  margin: 4px 0 12px;
+  color: #3f5b56;
+  font-size: 12px;
+}
+
+.actions {
+  display: grid;
+  gap: 8px;
+}
+
+button {
+  border: 1px solid #6e8f88;
+  background: #ffffff;
+  color: #0f1d1b;
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  text-align: left;
+}
+
+button.primary {
+  border-color: #0b8f76;
+  background: #dafcf4;
+  font-weight: 600;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.field {
+  margin-top: 10px;
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+  color: #35514b;
+}
+
+input {
+  border: 1px solid #a8c1bb;
+  border-radius: 8px;
+  padding: 6px 8px;
+  background: #fff;
+}
+
+.status {
+  margin: 10px 0 0;
+  min-height: 60px;
+  white-space: pre-wrap;
+  background: #fff;
+  border: 1px solid #c3d4d1;
+  border-radius: 10px;
+  padding: 8px;
+  font-family: Consolas, monospace;
+  font-size: 12px;
+}

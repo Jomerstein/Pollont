@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "BalonPie Sync",
+  "description": "Sincroniza automaticamente audio de YouTube con video de FLOW usando OCR del timer del partido.",
+  "version": "0.1.0",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://*.youtube.com/*",
+    "https://portal.app.flow.com.ar/*",
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "BalonPie Sync"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.youtube.com/*",
+        "https://portal.app.flow.com.ar/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "node_modules/tesseract.js/dist/tesseract.min.js",
+        "node_modules/tesseract.js/dist/worker.min.js",
+        "node_modules/tesseract.js-core/*.js",
+        "node_modules/tesseract.js-core/*.wasm"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
